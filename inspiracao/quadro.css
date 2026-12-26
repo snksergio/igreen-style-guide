@@ -1,0 +1,24 @@
+@font-face{font-family:Nexa;src:url(fonts/NexaBold.otf) format('opentype');font-weight:700;font-display:block}
+:root{--luz:#EDEFE9;--verde:#28A828;--lima:#7BD833;--folha:#0E4A1B;--noite:#050505}
+.luz{background:var(--luz);color:var(--verde)}.verde{background:var(--verde);color:#fff}.lima{background:var(--lima);color:var(--folha)}.folha{background:var(--folha);color:#fff}.noite{background:var(--noite);color:var(--lima)}
+.qv{position:relative;transform-origin:0 0;font-family:Nexa,sans-serif;font-weight:700;letter-spacing:-.03em}
+.qv *{margin:0;box-sizing:border-box}.qv svg{display:block;overflow:visible}.qv img{display:block;width:100%;height:100%;object-fit:cover;max-width:none}.qv u,.qv s,.qv i{text-decoration:none;font-style:normal}
+.pc{position:absolute;overflow:hidden;border-radius:var(--r);isolation:isolate;container-type:size;contain:strict}
+
+.pc-logo{background:var(--verde);color:#fff;display:grid;place-items:center}.pc-logo svg{width:60%}
+.pc-g{background:var(--noite);color:var(--lima);display:grid;place-items:center}.pc-g svg{height:44cqh}
+.pc-sol{background:var(--verde)}.pc-sol u{position:absolute;left:50%;bottom:-26cqw;width:136cqw;height:136cqw;margin-left:-68cqw;border-radius:50%;background:var(--lima)}.pc-sol img{position:absolute;left:50%;bottom:0;width:auto;height:76%}.pc-sol img:nth-of-type(2){height:68%;left:40%}
+.fxq{position:absolute;inset:0;overflow:hidden;background:var(--folha)}.pc-cena,.pc-pecas{background:var(--folha)}
+.cam{position:absolute;inset:0;transform-origin:50% 50%}.co{position:absolute;top:0;height:0}
+.ct{position:absolute;left:0;top:0;width:100%;overflow:hidden;border-radius:18px}
+.chapa{width:100%;height:100%;display:grid;place-items:center}.chapa .gg{width:44%}.chapa .ll{width:66%}
+.an{position:relative;width:100%;height:100%;overflow:hidden}.an u{position:absolute;left:-10%;bottom:-34%;width:120%;aspect-ratio:1;border-radius:50%}.an img{position:absolute;bottom:0;height:auto;transform:translateX(-50%)}.an b{position:absolute;left:8%;right:8%;top:7%;font-size:30px;line-height:1;letter-spacing:-.055em;text-wrap:balance}.an .ll{position:absolute;left:8%;bottom:7%;width:27%;color:#fff}.luzc{background:#dcf4c0;color:var(--folha)}
+
+.pc-aviso{background:linear-gradient(150deg,#8fe04a,#5cc22c)}.av{position:absolute;left:26px;right:26px;top:calc(50% - 76px);height:118px;display:flex;gap:18px;align-items:center;padding:0 26px 0 20px;background:#fff;border-radius:30px;color:#4c564b;box-shadow:0 14px 34px #0e4a1b26;will-change:transform}
+.av u{flex:none;width:68px;height:68px;border-radius:18px;background:var(--verde);color:#fff;display:grid;place-items:center}.av u svg{height:42px}.av p{flex:1;display:grid;grid-template-columns:1fr auto;font-size:24px;line-height:1.28;letter-spacing:-.025em}.av b{color:#0a120b}.av time{color:#98a295;font-size:21px}.av span{grid-column:1/3}
+[data-f=v] .av{height:176px;top:calc(50% - 104px);border-radius:44px;gap:28px;padding:0 38px 0 30px}[data-f=v] .av u{width:112px;height:112px;border-radius:30px}[data-f=v] .av u svg{height:70px}[data-f=v] .av p{font-size:41px}[data-f=v] .av time{font-size:35px}[data-f=v] .nm{font-size:84px}
+.pc-nomes{background:var(--folha);color:#fff}.nm{position:absolute;left:28px;top:0;height:100%;display:flex;align-items:center;white-space:nowrap;font-size:62px;letter-spacing:-.055em}.nm b{padding-right:.3em;transform:translateY(-4%)}.nm b:nth-child(odd){color:var(--lima)}
+
+.mo{position:absolute;inset:0;overflow:hidden}.mo.mo1{background:#d7f3b8;color:var(--folha)}.mo.mo2{background:var(--verde);color:#fff}.mo.mo3{background:#052410;color:#fff}.mo u{position:absolute;left:0;top:0;border-radius:50%;background:var(--lima)}.mo.mo3 u{background:var(--verde)}
+.mo p{position:absolute;left:5.4cqw;bottom:4.4cqw;font-size:17.4cqw;line-height:1.1;letter-spacing:-.06em;white-space:nowrap}.mo .ll{position:absolute;left:6.2cqw;top:6.4cqw;width:18cqw}.mo time{position:absolute;right:6.2cqw;top:5.4cqw;font-size:5.6cqw;line-height:1;letter-spacing:-.04em}
+.mo i,.mo s{display:inline-block}.mo i{overflow:hidden;vertical-align:top;padding:0 .03em .12em;margin:0 -.03em -.12em}.mo .sp{width:.25em}
