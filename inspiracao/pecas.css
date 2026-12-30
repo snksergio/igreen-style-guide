@@ -102,13 +102,13 @@ svg{overflow:visible}svg use{fill:inherit}svg{fill:currentColor}
 
 
 :root{--faixa:clamp(72px,6.4vw,124px)}.fim{height:calc(100svh - var(--faixa))}
-.ciclo{display:grid;min-height:var(--faixa);grid-template-columns:repeat(4,auto);gap:0 clamp(20px,3vw,var(--lado));padding:0 var(--lado);background:var(--noite);color:#fff}
+.ciclo{display:grid;min-height:var(--faixa);grid-template-columns:repeat(5,auto);gap:0 clamp(20px,3vw,var(--lado));padding:0 var(--lado);background:var(--noite);color:#fff}
 .ciclo a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0;font-size:clamp(17px,1.35vw,28px);line-height:1.2;color:inherit;text-decoration:none;transition:color .3s}
 .ciclo svg{flex:none;width:1.1em;height:1.1em;fill:none;stroke:var(--lima);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s var(--ease)}
 .ciclo a:focus-visible{outline:2px solid var(--lima);outline-offset:-6px}
 @media(hover:hover){.ciclo a:hover{color:var(--lima)}.ciclo a:hover svg{transform:translate(3px,-3px)}}
-@media(max-width:1180px){:root{--faixa:128px}.ciclo{grid-template-columns:1fr 1fr}.ciclo a:nth-child(n+3){border-top:1px solid #ffffff24}}
-@media(max-width:600px){:root{--faixa:232px}.ciclo{grid-template-columns:1fr}.ciclo a+a{border-top:1px solid #ffffff24}}
+@media(max-width:1300px){:root{--faixa:156px}.ciclo{grid-template-columns:1fr 1fr}.ciclo a:nth-child(n+3){border-top:1px solid #ffffff24}.ciclo a:last-child{grid-column:1/-1}}
+@media(max-width:600px){:root{--faixa:250px}.ciclo{grid-template-columns:1fr}.ciclo a+a{border-top:1px solid #ffffff24}}
 @media(prefers-reduced-motion:reduce){.ciclo *{transition:none}}
 
 
