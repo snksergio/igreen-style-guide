@@ -3917,7 +3917,9 @@ html.f20-navoff .fnav{opacity:0;pointer-events:none;transform:translateX(-50%) t
 
 
 .v3-cic{margin-top:clamp(64px,7vw,110px)}
-.v3-cic-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.v3-cic-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:26px}
+.v3-cic-g a{grid-column:span 3}
+.v3-cic-g a:nth-child(n+5){grid-column:span 4}
 .v3-cic-g a{position:relative;display:flex;flex-direction:column;padding:14px 14px 20px;border-radius:26px;text-decoration:none;color:var(--branco);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);transition:background .3s,border-color .3s}
 .v3-cic-g a:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.2)}
 .v3-cic-g a:focus-visible{outline:2px solid var(--verde-400);outline-offset:3px}
@@ -3930,7 +3932,7 @@ html.f20-navoff .fnav{opacity:0;pointer-events:none;transform:translateX(-50%) t
 .v3-cic-g .on small{color:rgba(255,255,255,.66)}
 
 @media (max-width:1024px){
-  .v3-cic-g{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .v3-cic-g{grid-template-columns:repeat(2,minmax(0,1fr))}.v3-cic-g a,.v3-cic-g a:nth-child(n+5){grid-column:auto}.v3-cic-g a:last-child{grid-column:1/-1}.v3-cic-g a:last-child img{aspect-ratio:32/9}
   .v3-con,.v3-ic{grid-template-columns:minmax(0,1fr)}
   .v3-ic-p{min-height:380px}
   .v3-an ul{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -3977,7 +3979,7 @@ html.f20-navoff .fnav{opacity:0;pointer-events:none;transform:translateX(-50%) t
   .v3-sh{flex-direction:column;align-items:flex-start}
   .v3-lst>div{grid-template-columns:minmax(0,1fr);gap:6px;padding:14px 0 18px}
   .v3-seg{max-width:100%}
-  .v3-cic-g{grid-template-columns:minmax(0,1fr)}
+  .v3-cic-g{grid-template-columns:minmax(0,1fr)}.v3-cic-g a:last-child img{aspect-ratio:16/9}
 }
 @media (prefers-reduced-motion:reduce){
   .v3m,.v3i,.v3i span,.v3-ic *,.v3-sol img,.v3-apr img{transition:none!important}
@@ -5718,12 +5720,13 @@ html.f20-navoff .fnav{opacity:0;pointer-events:none;transform:translateX(-50%) t
 
       
       <section class="f20-road f20-gx v3-cic" aria-labelledby="v3-ct" data-r style="--d:.16s">
-        <div class="f20-sh"><h3 id="v3-ct"><span>[B]</span> As seis páginas da marca</h3><p>Conheça, se inspire e depois faça.</p></div>
+        <div class="f20-sh"><h3 id="v3-ct"><span>[B]</span> As sete páginas da marca</h3><p>Conheça, se inspire e depois faça.</p></div>
         <div class="v3-cic-g">
           <a data-ciclo="apresentacao" href="../" target="_blank" rel="noopener"><img src="img/guia-v3/ciclo-guia.webp" alt="" loading="lazy"><b>Style Guide</b><p>A marca em movimento: o G, as cores, a Sol e as linhas.</p><small>Abrir a apresentação</small></a>
           <a data-ciclo="inspiracao" href="#b20" target="_blank" rel="noopener"><img src="img/guia-v3/ciclo-inspiracao.webp" alt="" loading="lazy"><b>Um dia de sol</b><p>Campanhas, posts, produtos e eventos para se inspirar.</p><small>Abrir a inspiração</small></a>
           <a data-ciclo="licenciados" href="#b20" target="_blank" rel="noopener"><img src="img/guia-v3/ciclo-licenciados.webp" alt="" loading="lazy"><b>Comunicação para licenciados</b><p>Publicidades para cursos, palestras, eventos e redes.</p><small>Abrir as publicidades</small></a>
           <a data-ciclo="conceitos" href="#b20" target="_blank" rel="noopener"><img src="img/guia-v3/ciclo-conceitos.webp" alt="" loading="lazy"><b>Conceitos de publicidade</b><p>Ideias de campanha para cada conexão, prontas para virar arte.</p><small>Abrir os conceitos</small></a>
+          <a data-ciclo="redes" href="#b20" target="_blank" rel="noopener"><img src="img/guia-v3/ciclo-redes.webp" alt="" loading="lazy"><b>Vídeos e imagens para redes</b><p>Filmes, peças, painel e e-mails que já saem prontos para postar.</p><small>Abrir os vídeos e imagens</small></a>
           <a data-ciclo="publicos" href="#b20" target="_blank" rel="noopener"><img src="img/guia-v3/ciclo-publicos.webp" alt="" loading="lazy"><b>Pesquisa de públicos</b><p>Quem compra cada produto, por idade, renda e região.</p><small>Abrir a pesquisa</small></a>
           <a class="on" href="#b00" data-go aria-current="page"><img src="img/guia-v3/ciclo-tecnico.webp" alt="" loading="lazy"><b>Documento técnico</b><p>Medidas, regras e os arquivos de cada material.</p><small>Você está aqui</small></a>
         </div>
