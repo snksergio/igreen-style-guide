@@ -5,3 +5,5 @@
 - Documento técnico V3: https://snksergio.github.io/igreen-style-guide/documento-tecnico/
 - Comunicação para licenciados: https://snksergio.github.io/igreen-style-guide/licenciados/
 - Conceitos de publicidade: https://snksergio.github.io/igreen-style-guide/conceitos/
+- Vídeos e imagens para redes: https://snksergio.github.io/igreen-style-guide/redes/
+- Pesquisa de públicos: https://snksergio.github.io/igreen-style-guide/publicos/
